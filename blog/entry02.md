@@ -9,6 +9,8 @@
   * I have gained cooperation skills with my peers through interacting with them to find out if certain technologies were popular or not.
 ##### How I organized my findings
   * I thought very hard about how to organize the technology I had found, but in the end I decided to use their purpose as a way to organize them.
+##### The Engineering Design Process
+  * I am currently in the 3rd phase of the engineering design process since I am researching possible solutions. The past few weeks, I've been looking at the problem, but now I'm starting to think of solutions to the problem.
 
 
 [Previous](entry01.md) | [Next](entry03.md)
