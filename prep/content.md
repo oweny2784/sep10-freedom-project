@@ -4,7 +4,7 @@ Topic: **Visual Arts and Design**
 ## Overview/Introduction/Context
 Visual arts and design is a field that carves a path for artistry and is what becomes a hobby for some. On this site, you will see the past, present, and future of Art. This will take you through both physical and digital devices and what they are used for.
 
-## Part A: Existing Technology
+## Part A: Preexisting Technology
 
 ##### Software
 * Clip Studio Paint.net
@@ -40,14 +40,14 @@ Visual arts and design is a field that carves a path for artistry and is what be
   * Costs 50-100 for a good one
   * Mimics writing experience like a standard pen
 
-## Part B: possible future technology
+## Part B: Technology only theorized
 * An all-purpose drawing utensil
   * Looks similar to a standard pencil
   * Paintbrush on the back
   * eraser shell instead of wood
-  * a switch that switches between graphite lead pencil writing and pen ink within a plastic tube
+  * A switch that switches between graphite lead pencil writing and pen ink within a plastic tube
   * Graphite lead can be replaced with colored lead
-  * will contain a drawing solver; however, will only use the utensil and no other materials
+  * Will contain a drawing solver; however, will only use the utensil and no other materials
   * Will have to buy extra lead/paint if the utensil runs out.
 * Drawing saver
   * Align it with your drawing
