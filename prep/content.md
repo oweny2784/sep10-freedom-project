@@ -7,7 +7,7 @@ Visual arts and design is a field that carves a path for artistry and is what be
 ## Part A: Preexisting Technology
 
 ##### Software
-* Clip Studio Paint.net
+* [Clip Studio Paint.net](https://dashboardicons.com/api/icons/external/simpleicons/krita/dark.png)
   * Can be used on all devices
   * Has tutorials to start your art journey
   * Must pay for services
