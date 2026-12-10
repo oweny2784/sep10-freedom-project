@@ -7,7 +7,7 @@ Visual arts and design is a field that carves a path for artistry and is what be
 ## Part A: Preexisting Technology
 
 ##### Software
-* [Clip Studio Paint.net](https://dashboardicons.com/api/icons/external/simpleicons/krita/brand.png)
+* Clip Studio Paint.net
   * Can be used on all devices
   * Has tutorials to start your art journey
   * Must pay for services
@@ -17,7 +17,7 @@ Visual arts and design is a field that carves a path for artistry and is what be
   * Can build a portfolio and sell your Art
   * Can pay if needed; however, it is available for free.
   * Can be used on iOS, Android, Chrome, Instagram, Facebook, Twitter
-* Krita.org
+* [Krita.org](https://dashboardicons.com/api/icons/external/simpleicons/krita/brand.png)
   * Has language-changing sections
   * Can donate to the website
   * Entirely free and customizable with specific paint strokes.
