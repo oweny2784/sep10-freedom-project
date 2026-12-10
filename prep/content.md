@@ -7,17 +7,17 @@ Visual arts and design is a field that carves a path for artistry and is what be
 ## Part A: Preexisting Technology
 
 ##### Software
-* Clip Studio Paint.net
+* [Clip Studio Paint.net](https://www.clipstudio.net/en/)
   * Can be used on all devices
   * Has tutorials to start your art journey
   * Must pay for services
-* ArtStation.com
+* [ArtStation.com](https://www.artstation.com/?sort_by=community&dimension=all)
   * A website to share your art
   * Can find a job through the website
   * Can build a portfolio and sell your Art
   * Can pay if needed; however, it is available for free.
   * Can be used on iOS, Android, Chrome, Instagram, Facebook, Twitter
-* [Krita.org](https://dashboardicons.com/api/icons/external/simpleicons/krita/brand.png)
+* [Krita.org](https://krita.org/en/)
   * Has language-changing sections
   * Can donate to the website
   * Entirely free and customizable with specific paint strokes.
