@@ -13,6 +13,7 @@ Visual arts and design is a field that carves a path for artistry and is what be
   * Has tutorials to start your art journey
   * Must pay for services
 * [ArtStation.com](https://www.artstation.com/?sort_by=community&dimension=all)
+  ![](https://static.cdnlogo.com/logos/a/25/artstation_thumb.png)
   * A website to share your art
   * Can find a job through the website
   * Can build a portfolio and sell your Art
