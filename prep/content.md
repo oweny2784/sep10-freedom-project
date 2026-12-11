@@ -18,7 +18,7 @@ Visual arts and design is a field that carves a path for artistry and is what be
   * Can pay if needed; however, it is available for free.
   * Can be used on iOS, Android, Chrome, Instagram, Facebook, Twitter
 * [Krita.org](https://krita.org/en/)
-  ![](https://commons.wikimedia.org/wiki/File:Calligrakrita-base.svg)
+  ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Calligrakrita-base.svg/3840px-Calligrakrita-base.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)
   * Has language-changing sections
   * Can donate to the website
   * Entirely free and customizable with specific paint strokes.
