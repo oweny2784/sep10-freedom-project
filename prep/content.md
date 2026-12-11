@@ -8,6 +8,7 @@ Visual arts and design is a field that carves a path for artistry and is what be
 
 ##### Software
 * [Clip Studio Paint.net](https://www.clipstudio.net/en/)
+  ![](https://static.macupdate.com/products/32454/m/clip-studio-paint-logo.png?v=1701875758)
   * Can be used on all devices
   * Has tutorials to start your art journey
   * Must pay for services
