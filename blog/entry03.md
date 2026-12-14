@@ -1,7 +1,7 @@
 # Entry 3
-##### X/X/XX
+##### 12/14/26
 
-Text
+
 
 [Previous](entry02.md) | [Next](entry04.md)
 
